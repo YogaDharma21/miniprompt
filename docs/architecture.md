@@ -1,8 +1,8 @@
-# Promptplate Architecture
+# MiniPrompt Architecture
 
 ## Overview
 
-Promptplate is an AI prompt management and sharing platform built as a polyglot monorepo.
+MiniPrompt is an AI prompt management and sharing platform built as a polyglot monorepo.
 
 ## Tech Stack
 
@@ -16,7 +16,7 @@ Promptplate is an AI prompt management and sharing platform built as a polyglot 
 ## Project Structure
 
 ```
-promptplate/
+miniprompt/
 ├── apps/
 │   ├── web/        # Next.js frontend (port 3000)
 │   └── backend/   # Laravel API (port 8000)

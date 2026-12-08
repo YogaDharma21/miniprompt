@@ -3,7 +3,7 @@ $ErrorActionPreference = "Stop"
 $ScriptDir = Split-Path -Parent $MyInvocation.MyCommand.Path
 $ProjectDir = Split-Path -Parent $ScriptDir
 
-Write-Host "Installing Promptplate dependencies..." -ForegroundColor Cyan
+Write-Host "Installing MiniPrompt dependencies..." -ForegroundColor Cyan
 
 $BackendDir = Join-Path $ProjectDir "apps\backend"
 $FrontendDir = Join-Path $ProjectDir "apps\web"

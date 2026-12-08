@@ -48,7 +48,7 @@ export function AppSidebar({
                                 </div>
                                 <div className="flex flex-col gap-0.5 leading-none">
                                     <span className="text-lg font-semibold">
-                                        Prompt Plate
+                                        MiniPrompt
                                     </span>
                                 </div>
                             </Link>

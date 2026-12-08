@@ -12,13 +12,13 @@ export default function page() {
                 <div className="flex h-6 w-6 items-center justify-center rounded-md bg-primary text-primary-foreground">
                     <GalleryVerticalEnd className="size-4" />
                 </div>
-                Prompt Plate
+                MiniPrompt
             </Link>
             <div className="space-y-8">
                 <div className="text-center">
                     <h1 className="text-3xl font-bold mb-4">Privacy Policy</h1>
                     <p className="text-muted-foreground">
-                        Welcome to Prompt Plate. We value your privacy and are
+                        Welcome to MiniPrompt. We value your privacy and are
                         committed to protecting your personal information. This
                         Privacy Policy outlines how we collect, use, and
                         safeguard your data when you use our website.
@@ -99,10 +99,10 @@ export default function page() {
                         If you have any questions about this Privacy Policy,
                         please contact us at{" "}
                         <a
-                            href="mailto:support@promptplate.com"
+                            href="mailto:support@miniprompt.com"
                             className="text-primary hover:underline"
                         >
-                            support@promptplate.com
+                            support@miniprompt.com
                         </a>
                         .
                     </p>

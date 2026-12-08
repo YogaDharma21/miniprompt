@@ -7,7 +7,7 @@ PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 
 cd "$PROJECT_DIR"
 
-echo "Starting Promptplate with Docker..."
+echo "Starting MiniPrompt with Docker..."
 echo ""
 echo "Backend API: http://localhost:8000"
 echo "Frontend: http://localhost:3000"

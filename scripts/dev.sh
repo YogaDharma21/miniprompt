@@ -7,7 +7,7 @@ PROJECT_DIR="$(dirname "$SCRIPT_DIR")"
 
 cd "$PROJECT_DIR"
 
-echo "Starting Promptplate development servers..."
+echo "Starting MiniPrompt development servers..."
 echo ""
 echo "Backend: http://localhost:8000"
 echo "Frontend: http://localhost:3000"

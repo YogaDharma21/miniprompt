@@ -1,4 +1,4 @@
-# Promptplate
+# MiniPrompt
 
 A polyglot monorepo for an AI prompt management and sharing platform.
 
@@ -12,7 +12,7 @@ A polyglot monorepo for an AI prompt management and sharing platform.
 ## Project Structure
 
 ```
-promptplate/
+miniprompt/
 ├── apps/
 │   ├── web/        # Next.js frontend application
 │   └── backend/    # Laravel REST API

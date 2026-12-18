@@ -5,7 +5,7 @@ $ProjectDir = Split-Path -Parent $ScriptDir
 
 Set-Location $ProjectDir
 
-Write-Host "Starting Promptplate with Docker..." -ForegroundColor Cyan
+Write-Host "Starting MiniPrompt with Docker..." -ForegroundColor Cyan
 Write-Host ""
 Write-Host "Backend API: http://localhost:8000"
 Write-Host "Frontend: http://localhost:3000"

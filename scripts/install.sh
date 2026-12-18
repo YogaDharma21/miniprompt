@@ -2,7 +2,7 @@
 
 set -e
 
-echo "Installing Promptplate dependencies..."
+echo "Installing MiniPrompt dependencies..."
 
 # Install backend dependencies
 echo "Installing backend dependencies..."

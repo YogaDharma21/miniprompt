@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-    title: "Prompt Plate",
+    title: "MiniPrompt",
     description:
         "Discover, share, and create amazing prompts for AI-powered creativity",
 };

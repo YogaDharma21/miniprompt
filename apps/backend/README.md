@@ -3,19 +3,19 @@
 <!-- PROJECT LOGO -->
 <br />
 <div align="center">
-  <a href="https://github.com/github_username/repo_name">
+  <a href="https://github.com/YogaDharma21/miniprompt">
     <img src="public/logo.png" alt="Logo" width="80" height="80">
   </a>
 
-<h3 align="center">Prompt Plate (backend version)</h3>
+<h3 align="center">MiniPrompt (backend version)</h3>
   <p align="center">
     Work with AI with your command in charge
     <br />
-    <a href="https://github.com/YogaDharma21/promptplate">View Demo</a>
+    <a href="https://github.com/YogaDharma21/miniprompt">View Demo</a>
     &middot;
-    <a href="https://github.com/YogaDharma21/promptplate/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
+    <a href="https://github.com/YogaDharma21/miniprompt/issues/new?labels=bug&template=bug-report---.md">Report Bug</a>
     &middot;
-    <a href="https://github.com/YogaDharma21/promptplate/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
+    <a href="https://github.com/YogaDharma21/miniprompt/issues/new?labels=enhancement&template=feature-request---.md">Request Feature</a>
   </p>
 </div>
 
@@ -77,12 +77,12 @@ To get a local copy up and running follow these simple example steps.
 
 1. **Clone the repository:**
     ```sh
-    git clone https://github.com/YogaDharma21/promptplate-backend
+    git clone https://github.com/YogaDharma21/miniprompt-backend
     ```
 
 2. **Navigate into the project directory:**
     ```sh
-    cd promptplate-backend
+    cd miniprompt-backend
     ```
 
 3. **Install PHP dependencies using Composer:**
@@ -142,7 +142,7 @@ Distributed under the project_license. See `LICENSE.txt` for more information.
 
 Yoga Dharma - [@yogadharma21\_](https://www.instagram.com/yogadharma21_/) - yogadharmaputra2006@gmail.com
 
-Project Link: [https://github.com/YogaDharma21/promptplate](https://github.com/YogaDharma21/promptplate)
+Project Link: [https://github.com/YogaDharma21/miniprompt](https://github.com/YogaDharma21/miniprompt)
 
 <p align="right">(<a href="#readme-top">back to top</a>)</p>
 

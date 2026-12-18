@@ -1,8 +1,8 @@
-# Opencode Rules for Promptplate
+# Opencode Rules for MiniPrompt
 
 ## Project Overview
 
-This is **Promptplate** - an AI prompt management and sharing platform built as a polyglot monorepo.
+This is **MiniPrompt** - an AI prompt management and sharing platform built as a polyglot monorepo.
 
 ## Tech Stack
 
@@ -45,6 +45,6 @@ apps/
 
 ## Important Notes
 
-- This is Promptplate, a real application - not a template
+- This is MiniPrompt, a real application - not a template
 - Follow Laravel/Next.js best practices for respective apps
 - Tests live within each app (PHPUnit for backend, built-in for Next.js)

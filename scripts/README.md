@@ -1,6 +1,6 @@
 # Scripts
 
-This folder contains utility scripts for the Promptplate monorepo.
+This folder contains utility scripts for the MiniPrompt monorepo.
 
 ## Available Scripts
 

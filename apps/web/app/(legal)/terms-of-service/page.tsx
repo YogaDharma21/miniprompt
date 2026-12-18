@@ -13,14 +13,14 @@ export default function page() {
                     <div className="flex h-6 w-6 items-center justify-center rounded-md bg-primary text-primary-foreground">
                         <GalleryVerticalEnd className="size-4" />
                     </div>
-                    Prompt Plate
+                    MiniPrompt
                 </Link>
             </div>
             <h1 className="text-4xl font-bold text-center">Terms of Service</h1>
             <section className="space-y-4">
                 <h2 className="text-2xl font-semibold">1. Introduction</h2>
                 <p className="text-muted-foreground">
-                    Welcome to PromptPlate, a platform for discovering, sharing,
+                    Welcome to MiniPrompt, a platform for discovering, sharing,
                     and collaborating on AI prompts. By accessing our service,
                     you agree to these terms governing the use of prompts,
                     community interactions, and content ownership.
@@ -33,7 +33,7 @@ export default function page() {
                 <ul className="list-disc pl-6 space-y-3 text-muted-foreground">
                     <li>
                         You retain ownership of prompts you create but grant
-                        PromptPlate a worldwide license to host and distribute
+                        MiniPrompt a worldwide license to host and distribute
                         your content
                     </li>
                     <li>
@@ -70,7 +70,7 @@ export default function page() {
                     4. Content Disclaimer
                 </h2>
                 <p className="text-muted-foreground">
-                    PromptPlate does not guarantee prompt effectiveness or AI
+                    MiniPrompt does not guarantee prompt effectiveness or AI
                     output quality. Users are responsible for verifying prompt
                     results and complying with AI providers' terms. We reserve
                     the right to remove any content violating our policies.
@@ -82,7 +82,7 @@ export default function page() {
                 </h2>
                 <p className="text-muted-foreground">
                     We are not responsible for any damages resulting from prompt
-                    usage. AI outputs are not controlled by PromptPlate and
+                    usage. AI outputs are not controlled by MiniPrompt and
                     should not be considered professional advice.
                 </p>
             </section>
@@ -97,7 +97,7 @@ export default function page() {
             <div className="pt-6 border-t">
                 <p className="text-sm text-muted-foreground">
                     Last updated: {new Date().getFullYear()}. Contact us at
-                    legal@promptplate.com with questions.
+                    legal@miniprompt.com with questions.
                 </p>
             </div>
         </div>
